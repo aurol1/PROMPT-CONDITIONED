@@ -1,0 +1,5 @@
+numpy>=1.24,<3
+nltk==3.9.1
+langdetect==1.0.9
+immutabledict==4.2.0
+absl-py==2.1.0

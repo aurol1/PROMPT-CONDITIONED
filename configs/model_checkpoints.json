@@ -1,0 +1,11 @@
+{
+  "llama": {
+    "repository": "meta-llama/Llama-3.1-8B-Instruct"
+  },
+  "qwen": {
+    "repository": "Qwen/Qwen2.5-7B-Instruct"
+  },
+  "qwen3b": {
+    "repository": "Qwen/Qwen2.5-3B-Instruct"
+  }
+}

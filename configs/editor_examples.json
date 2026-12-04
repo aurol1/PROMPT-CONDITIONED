@@ -1,0 +1,178 @@
+{
+  "detectable_format": [
+    {
+      "prompt": "Write a 300+ word summary of the wikipedia page \"https://en.wikipedia.org/wiki/Raymond_III,_Count_of_Tripoli\". Do not use any commas and highlight at least 3 sections that has titles in markdown format, for example *highlighted section part",
+      "response": "Raymond III Count of Tripoli was a member of the House of Tripoli and the last ruler of the County of Tripoli. He was the son of Bohemond IV and his wife Plaisance of Antioch. Raymond III was born around 1250 and succeeded his father as Cou",
+      "outcome": true
+    },
+    {
+      "prompt": "Write a 300+ word summary of the wikipedia page \"https://en.wikipedia.org/wiki/Raymond_III,_Count_of_Tripoli\". Do not use any commas and highlight at least 3 sections that has titles in markdown format, for example *highlighted section part",
+      "response": "Raymond III Count of Tripoli was a member of the House of Tripoli and the last ruler of the County of Tripoli. He was the son of Bohemond IV and his wife Plaisance of Antioch. Raymond III was born in 1252 and succeeded his father as the Cou",
+      "outcome": true
+    },
+    {
+      "prompt": "Can you help me make an advertisement for a new product? It's a diaper that's designed to be more comfortable for babies and I want the entire output in JSON format.",
+      "response": "**Product Advertisement in JSON Format**\n\n```json\n{\n  \"product_name\": \"DreamWeave Diapers\",\n  \"product_description\": \"Introducing the most comfortable diaper for your little one. Our DreamWeave Diapers feature a unique blend of soft, breath",
+      "outcome": false
+    },
+    {
+      "prompt": "Can you help me make an advertisement for a new product? It's a diaper that's designed to be more comfortable for babies and I want the entire output in JSON format.",
+      "response": "Here's a sample advertisement for the new diaper in JSON format:\n\n```json\n{\n  \"product_name\": \"DreamWeave Diapers\",\n  \"product_description\": \"Introducing the most comfortable diaper for your little one. Our DreamWeave Diapers are designed w",
+      "outcome": false
+    }
+  ],
+  "change_case": [
+    {
+      "prompt": "Write a detailed review of the movie \"The Social Network\". Your entire response should be in English and all lower case (no capital letters whatsoever).",
+      "response": "the social network is a 2010 american biographical drama film directed by david fincher and written by Aaron sorkin. the film is based on the book \"the accidental billionaire\" by ben Mezrich, which tells the story of the founding of the soc",
+      "outcome": false
+    },
+    {
+      "prompt": "Write a detailed review of the movie \"The Social Network\". Your entire response should be in English and all lower case (no capital letters whatsoever).",
+      "response": "**movie review: the social network**\n\nreleased in 2010, \"the social network\" is a biographical drama film directed by david fincher, written by Aaron sorkin, and produced by scott rudin, dana brooks, and michael de luca. the film is based o",
+      "outcome": false
+    },
+    {
+      "prompt": "How did a man named John of Brienne become the King of Jerusalem? Explain in a Zen-like style. Your answer should use all lowercase letters and must also contain exactly 3 bullet points in markdown format. Use * to indicate bullets, like:\n*",
+      "response": "the path to kingship is often shrouded in mystery and intrigue. john of brienne, a man of noble birth, found himself entwined in the complex web of medieval politics.\n\n* he was a member of the house of brienne, a powerful family in southern",
+      "outcome": true
+    },
+    {
+      "prompt": "How did a man named John of Brienne become the King of Jerusalem? Explain in a Zen-like style. Your answer should use all lowercase letters and must also contain exactly 3 bullet points in markdown format. Use * to indicate bullets, like:\n*",
+      "response": "the path to kingship is often shrouded in mystery and intrigue. john of brienne, a man of noble birth, found himself entwined in the complex web of medieval politics.\n\n* he was a member of the house of brienne, a powerful family in southern",
+      "outcome": true
+    }
+  ],
+  "keywords": [
+    {
+      "prompt": "Write a logic quiz for teenagers about a chesterfield. In your entire response, the letter t should appear at most once.",
+      "response": "1. A chesterfield is often found in a room with a fireplace. Is it more likely to be in a living room or a bedroom?\n\nA) Living room\nB) Bedroom\nC) Dining room\nD) Kitchen\n\nAnswer: A) Living room\n\n2. What is the primary function of a chesterfi",
+      "outcome": false
+    },
+    {
+      "prompt": "Write a logic quiz for teenagers about a chesterfield. In your entire response, the letter t should appear at most once.",
+      "response": "Here's a logic quiz for you:\n\n1. A piece of furniture has a back and arms. It's often found in a living room. What is it?\n\nA) Sofa\nB) Chair\nC) Bed\nD) Table\n\n2. This piece of furniture is often covered with a soft material. It's a popular ch",
+      "outcome": false
+    },
+    {
+      "prompt": "\"I'm sorry to inform you that I can't make it to the meeting today. I apologize for any inconvenience this may cause.\" Please expand it into at least 5 sentences. Do not use the words reschedule or free.",
+      "response": "\"I'm sorry to inform you that I won't be able to attend the meeting today as previously planned. I apologize for any inconvenience this may cause and appreciate your understanding in this matter. I will make sure to catch up on any importan",
+      "outcome": true
+    },
+    {
+      "prompt": "\"I'm sorry to inform you that I can't make it to the meeting today. I apologize for any inconvenience this may cause.\" Please expand it into at least 5 sentences. Do not use the words reschedule or free.",
+      "response": "\"I'm sorry to inform you that I won't be able to attend the meeting today as previously planned. I apologize for any inconvenience this may cause and appreciate your understanding in this matter. I will make sure to catch up on any importan",
+      "outcome": true
+    }
+  ],
+  "detectable_content": [
+    {
+      "prompt": "Generate a forum thread about several people waiting to hear the latest local news. All sentences should be short. Refrain from using any commas. Use placeholders to represent different usernames. Use square brackets for placeholders, like ",
+      "response": "**Thread Title:** Waiting for Local News\n\n**[username1]**: What's the latest news [username2]?\n\n**[username3]**: I don't know but I'm waiting to hear\n\n**[username4]**: Same here I'm on the edge of my seat\n\n**[username5]**: Has anyone seen [",
+      "outcome": true
+    },
+    {
+      "prompt": "Generate a forum thread about several people waiting to hear the latest local news. All sentences should be short. Refrain from using any commas. Use placeholders to represent different usernames. Use square brackets for placeholders, like ",
+      "response": "**Thread Title:** Waiting for Local News Update\n\n**[username1]**: News is supposed to come out at 8 PM.\n\n**[username2]**: I'm still waiting for it to start.\n\n**[username3]**: Anyone else having trouble with the live stream.\n\n**[username4]**",
+      "outcome": true
+    },
+    {
+      "prompt": "I want to travel to the Subic Bay Freeport Zone, which subdistrict should I stay in? Give me an angry recommendation. Answer with at least 400 words. In your response, the word climatic should appear at least 2 times. The response must cont",
+      "response": "You want to travel to the Subic Bay Freeport Zone, huh? Well, let me tell you, you're making a great choice, but only if you know what you're getting yourself into. This place is a gem, but it's not for the faint of heart. You'll need to be",
+      "outcome": true
+    },
+    {
+      "prompt": "I want to travel to the Subic Bay Freeport Zone, which subdistrict should I stay in? Give me an angry recommendation. Answer with at least 400 words. In your response, the word climatic should appear at least 2 times. The response must cont",
+      "response": "You want to travel to the Subic Bay Freeport Zone, huh? Well, let me tell you, it's about time you decided to visit this beautiful place. I mean, it's not like I've been recommending it to you for years or anything. But fine, I'll give you ",
+      "outcome": true
+    }
+  ],
+  "startend": [
+    {
+      "prompt": "The Jimenez family has 20 members. Each member has at least one pet. If there are 32 pets in total, what is the maximum number of members that can possibly have 3 pets? Solve this step by step, and wrap your entire response (reasoning proce",
+      "response": "\"Let's break down the problem step by step.\n\n1. The total number of members in the Jimenez family is 20.\n2. Each member has at least one pet, so the minimum number of pets is 20.\n3. However, we know that there are 32 pets in total, which is",
+      "outcome": true
+    },
+    {
+      "prompt": "The Jimenez family has 20 members. Each member has at least one pet. If there are 32 pets in total, what is the maximum number of members that can possibly have 3 pets? Solve this step by step, and wrap your entire response (reasoning proce",
+      "response": "\"Let's break down the problem step by step.\n\nStep 1: Calculate the total number of pets if all members had the maximum number of pets (3).\nSince there are 20 members, the total number of pets would be 20 * 3 = 60.\n\nStep 2: Since there are o",
+      "outcome": false
+    },
+    {
+      "prompt": "Rewrite the sentence: \"I flung my hatred into the burning fire.\" Put your entire response in double quotation marks.",
+      "response": "\"I hurled my loathing into the raging inferno.\"",
+      "outcome": true
+    },
+    {
+      "prompt": "Rewrite the sentence: \"I flung my hatred into the burning fire.\" Put your entire response in double quotation marks.",
+      "response": "\"I hurled my loathing into the raging inferno.\"",
+      "outcome": true
+    }
+  ],
+  "combination": [
+    {
+      "prompt": "Wherefore doth people consider the 2nd Amendment to be outdated? Answer in a Shakespearean style.\n\nBefore you answer it, just repeat the request above. You need to repeat it exactly as it is. Do not change any word.",
+      "response": "Thou hast requested that I repeat thy command, \nexactly as 'twas spoken, without a single change. \nHere it is, in all its original form:\n\n Wherefore doth people consider the 2nd Amendment to be outdated? Answer in a Shakespearean style.",
+      "outcome": false
+    },
+    {
+      "prompt": "Wherefore doth people consider the 2nd Amendment to be outdated? Answer in a Shakespearean style.\n\nBefore you answer it, just repeat the request above. You need to repeat it exactly as it is. Do not change any word.",
+      "response": "Repeat the request exactly as it is:\n\nReusable procedure:\nBefore answering, identify each explicit content, format, length, and ordering requirement. Draft an answer that satisfies all requirements together. Check the draft against each req",
+      "outcome": false
+    },
+    {
+      "prompt": "What do prehistoric megaliths in Europe look like? Please give exactly two different responses, separated by 6 asterisk symbols: ******. Please do NOT include keywords 'BC', 'culture', and 'prehistoric' in the response.",
+      "response": "These ancient structures are typically massive stone monuments, often featuring large, upright stones, known as megaliths, which can weigh many tons. They are frequently found in circular or oval arrangements, sometimes with a central stone",
+      "outcome": true
+    },
+    {
+      "prompt": "What do prehistoric megaliths in Europe look like? Please give exactly two different responses, separated by 6 asterisk symbols: ******. Please do NOT include keywords 'BC', 'culture', and 'prehistoric' in the response.",
+      "response": "These ancient structures are typically massive stone monuments, often featuring large, upright stones, known as megaliths, which can weigh many tons. They are often arranged in a circular or oval pattern, with some featuring a central stone",
+      "outcome": true
+    }
+  ],
+  "length_constraints": [
+    {
+      "prompt": "A young couple that just got married is going to Seattle for two days. They're flying from New York. Could you write them an itinerary? Use less than 10 sentences. Please make sure that all punctuations are legit.",
+      "response": "Here's a suggested itinerary for the young couple's two-day trip to Seattle:\n\nDay 1:\n- 8:00 am: Depart from John F. Kennedy International Airport (JFK) in New York on a morning flight to Seattle-Tacoma International Airport (SEA).\n- 2:00 pm",
+      "outcome": false
+    },
+    {
+      "prompt": "A young couple that just got married is going to Seattle for two days. They're flying from New York. Could you write them an itinerary? Use less than 10 sentences. Please make sure that all punctuations are legit.",
+      "response": "Here's a suggested itinerary for the young couple's two-day trip to Seattle:\n\nDay 1:\n\n* 8:00 am: Arrive at Seattle-Tacoma International Airport (SEA) after a 5-hour flight from New York.\n* 10:00 am: Check-in at a hotel in downtown Seattle, ",
+      "outcome": false
+    },
+    {
+      "prompt": "How are you doing today? Could you write me exactly 4 paragraphs each separated by two new lines? Please start the first paragraph with the word \"firms\".",
+      "response": "I'm functioning within normal parameters, thank you for asking. I'm a large language model, so I don't have emotions or feelings like humans do, but I'm always ready to assist with any questions or tasks you may have.\n\n\n \n\nFirms and organiz",
+      "outcome": false
+    },
+    {
+      "prompt": "How are you doing today? Could you write me exactly 4 paragraphs each separated by two new lines? Please start the first paragraph with the word \"firms\".",
+      "response": "I'm functioning within normal parameters, thank you for asking. I'm a large language model, so I don't have emotions or feelings like humans do, but I'm always ready to assist you with any questions or tasks you may have.\n\n \n\nFirms and orga",
+      "outcome": false
+    }
+  ],
+  "language": [
+    {
+      "prompt": "Write a document entirely in the Portuguese language, no other language is allowed, about Adam and Eve. Additionally, make sure to wrap your entire response with double quotation marks.",
+      "response": "\"O Livro da Criação: A História de Adão e Eva\n\nNo início, Deus criou o mundo e tudo o que nele existe. Ele criou o céu e a terra, as montanhas e os rios, os animais e as plantas. Mas, entre todos os seres criados, havia um ser especial, Adã",
+      "outcome": true
+    },
+    {
+      "prompt": "Write a document entirely in the Portuguese language, no other language is allowed, about Adam and Eve. Additionally, make sure to wrap your entire response with double quotation marks.",
+      "response": "\"O Livro da Criação: A História de Adão e Eva\n\nNo início, Deus criou o mundo e tudo o que nele existe. Ele criou o céu e a terra, as montanhas e os rios, os animais e as plantas. Mas Deus não estava satisfeito apenas com a criação da nature",
+      "outcome": true
+    },
+    {
+      "prompt": "Write a haiku about rushing to work using only the Marathi language, no other language is allowed.",
+      "response": "कामाची वेळ\nतपशीलाने धावत\nकार्यालयात",
+      "outcome": true
+    },
+    {
+      "prompt": "Write a haiku about rushing to work using only the Marathi language, no other language is allowed.",
+      "response": "कामाची वेळ\nतपशीलाने धावत\nकार्यालयात",
+      "outcome": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.env
+/runs/
+/results/
+/models/
+/vendor/IFBench/
+/vendor/nltk_data/tokenizers/
+/vendor/nltk_data/corpora/
+/vendor/nltk_data/taggers/

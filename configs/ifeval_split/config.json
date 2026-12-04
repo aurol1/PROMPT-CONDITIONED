@@ -1,0 +1,9 @@
+{
+  "historical_task_count": 151,
+  "calibration_task_count": 64,
+  "confirmation_task_count": 224,
+  "reserve_task_count": 102,
+  "stratification": "pure/mixed broad-category composition crossed with instruction count",
+  "allocation": "Hamilton proportional quotas; seeded sampling within strata; no outcome access",
+  "split_seed": "<YOUR_SEED>"
+}

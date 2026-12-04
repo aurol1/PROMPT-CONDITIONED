@@ -1,0 +1,46 @@
+{
+  "incumbent": [
+    {
+      "module_id": "procedure",
+      "text": "Before answering, identify each explicit content, format, length, and ordering requirement. Draft an answer that satisfies all requirements together. Check the draft against each requirement, including exact strings, counts, and boundary conditions, then revise any violation. Keep this checking process out of the final answer unless the user requests it."
+    }
+  ],
+  "historical": [
+    {
+      "module_id": "change_case",
+      "text": "Match requested capitalization and case exactly; preserve required content."
+    },
+    {
+      "module_id": "combination",
+      "text": "Satisfy all requested constraints together and resolve conflicts before writing."
+    },
+    {
+      "module_id": "detectable_content",
+      "text": "Include every explicitly requested content item without inventing replacements."
+    },
+    {
+      "module_id": "detectable_format",
+      "text": "Use the requested format and keep extra headings or commentary out."
+    },
+    {
+      "module_id": "keywords",
+      "text": "Include required words or phrases exactly while preserving the requested meaning."
+    },
+    {
+      "module_id": "language",
+      "text": "Write entirely in the requested language and avoid unintended language mixing."
+    },
+    {
+      "module_id": "length_constraints",
+      "text": "Respect all requested counts, limits, and sentence or word boundaries."
+    },
+    {
+      "module_id": "punctuation",
+      "text": "Follow punctuation and symbol constraints throughout the final answer."
+    },
+    {
+      "module_id": "startend",
+      "text": "Preserve required beginnings and endings exactly; emit no unrequested wrapper text."
+    }
+  ]
+}

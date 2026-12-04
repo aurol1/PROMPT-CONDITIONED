@@ -1,0 +1,123 @@
+{
+  "attention": "sdpa",
+  "batch_size": 4,
+  "bootstrap_repetitions": 5000,
+  "bootstrap_seed": "<YOUR_SEED>",
+  "generation_seed": "<YOUR_SEED>",
+  "category_order": [
+    "change_case",
+    "combination",
+    "length_constraints",
+    "language"
+  ],
+  "conditions": [
+    "no_skill",
+    "incumbent",
+    "decompose_check",
+    "observed_failure",
+    "minimal_patch",
+    "compact_planning"
+  ],
+  "max_input_plus_output_tokens": 1744896,
+  "no_editor_no_retry_no_new_fit": true,
+  "policies": {
+    "global_source_strategy": {
+      "change_case": "observed_failure",
+      "combination": "observed_failure",
+      "language": "observed_failure",
+      "length_constraints": "observed_failure"
+    },
+    "global_strategy_source_means": {
+      "compact_planning": 0.03125,
+      "decompose_check": 0.0,
+      "minimal_patch": 0.0,
+      "observed_failure": 0.03125
+    },
+    "source_by_group": {
+      "change_case": "decompose_check",
+      "combination": "decompose_check",
+      "language": "observed_failure",
+      "length_constraints": "decompose_check"
+    },
+    "source_positive_gate": {
+      "change_case": "incumbent",
+      "combination": "decompose_check",
+      "language": "incumbent",
+      "length_constraints": "incumbent"
+    }
+  },
+  "primary": "macro strict prompt gain: source_by_group minus global_source_strategy",
+  "request_order_seed": "<YOUR_SEED>",
+  "requests": 426,
+  "schema_version": "ifeval_final_audit_v1",
+  "scope": "Fresh examples in four existing categories; no unseen-category transfer or learned RSI",
+  "source_gains": {
+    "change_case": {
+      "compact_planning": 0.0,
+      "decompose_check": 0.0,
+      "minimal_patch": 0.0,
+      "observed_failure": 0.0
+    },
+    "combination": {
+      "compact_planning": 0.125,
+      "decompose_check": 0.125,
+      "minimal_patch": 0.0,
+      "observed_failure": 0.125
+    },
+    "language": {
+      "compact_planning": 0.0,
+      "decompose_check": -0.125,
+      "minimal_patch": 0.0,
+      "observed_failure": 0.0
+    },
+    "length_constraints": {
+      "compact_planning": 0.0,
+      "decompose_check": 0.0,
+      "minimal_patch": 0.0,
+      "observed_failure": 0.0
+    }
+  },
+  "source_screen_total_cost": {
+    "by_stage": {
+      "diagnostic": {
+        "input_tokens": 2379,
+        "output_tokens": 3964,
+        "requests": 16
+      },
+      "editor": {
+        "input_tokens": 25964,
+        "output_tokens": 3377,
+        "requests": 16
+      },
+      "source_label_candidate": {
+        "input_tokens": 22620,
+        "output_tokens": 54980,
+        "requests": 128
+      },
+      "source_label_incumbent": {
+        "input_tokens": 4873,
+        "output_tokens": 13214,
+        "requests": 32
+      }
+    },
+    "generation_duration_s": 1931.4013067040796,
+    "input_plus_output_tokens": 131371,
+    "input_tokens": 55836,
+    "output_tokens": 75535,
+    "requests": 192,
+    "truncated_calls": 18,
+    "truncations_by_stage": {
+      "diagnostic": 1,
+      "source_label_candidate": 14,
+      "source_label_incumbent": 3
+    },
+    "unique_batches": 48
+  },
+  "task_counts": {
+    "change_case": 20,
+    "combination": 14,
+    "language": 5,
+    "length_constraints": 32
+  },
+  "wall_time_cap_seconds": 5400
+}
